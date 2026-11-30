@@ -8,3 +8,5 @@ Les données brutes sont stockées dans `data/raw/croissance.csv`.
 samah 
 ## Licence
 Licence MIT
+## Méthode
+Le taux de croissance est calculé sur la phase exponentielle.
